@@ -1,0 +1,27 @@
+dotnet new webapi -n UniversityApiProject
+cd UniversityApiProject
+
+dotnet add package Microsoft.EntityFrameworkCore
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer
+dotnet add package Microsoft.EntityFrameworkCore.Tools
+
+dotnet add package Swashbuckle.AspNetCore
+
+dotnet ef migrations add InitialCreate
+dotnet ef database update
+
+dotnet run
+
+
+
+Install-Package Microsoft.EntityFrameworkCore.Design
+OR
+dotnet add <StartupProject> package Microsoft.EntityFrameworkCore.Design
+dotnet add UniversityApiProject package Microsoft.EntityFrameworkCore.Design
+
+dotnet ef migrations add Course
+dotnet ef migrations add Enrollment
+dotnet ef migrations add Student
+
+
+
